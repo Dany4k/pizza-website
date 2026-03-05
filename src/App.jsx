@@ -1,9 +1,11 @@
 import { useState } from "react";
 import { pizzas } from "./data/pizzas";
+import { drinks } from "./data/drinks";
 import { useCart } from "./hooks/useCart";
 import "./App.css";
 
 import PizzaCard from "./components/PizzaCard";
+import DrinkCard from "./components/DrinkCard";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import Menu from "./components/Menu";
@@ -22,7 +24,7 @@ export default function App() {
       <Hero />
 
       {/* MENU */}
-      <Menu pizzas={pizzas} addToCart={addToCart} />
+      <Menu pizzas={pizzas} drinks={drinks} addToCart={addToCart} />
 
       {/* FOOTER */}
       <Footer />
